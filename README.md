@@ -1,6 +1,6 @@
-<img src="docs/icon.svg" width="96" alt="DelveDown のアイコン">
-
 # DelveDown
+
+![DelveDown の見出し。松明の立つ石の台から暗い入り口へ降りる段と、段の上に立つ「@」](docs/hero.png)
 
 ターミナルで遊ぶ、文字で描くダンジョンのローグライクです。curses で動くので SSH 越しにも遊べます。
 1回のプレイは15〜30分ほど。地下10階のボスを倒して宝を手に入れればクリアです。
